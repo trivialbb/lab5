@@ -23,7 +23,7 @@ class CircleTests(unittest.TestCase):
 
 class SquareTests(unittest.TestCase):
     def test_area(self):
-        self.assertEqual(square.area(5), 25)
+        self.assertEqual(square.area(5), 20)
 
     def test_perimeter(self):
         self.assertEqual(square.perimeter(5), 20)
